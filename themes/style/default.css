@@ -770,7 +770,7 @@ body > div.__base__ {
 	margin-left: -24%;
 	opacity: 0;
 	pointer-events: none;
-	visibility: hidden;
+	display: none;
 }
 
 @media only screen and (max-width: 959px) {
